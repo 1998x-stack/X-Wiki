@@ -9,7 +9,7 @@
 
 > 一句话：iPhone 语音备忘录 → 本地转写 → 带证据链的 wiki；音频与转写缓存**永不离开本机**，公开仓库只含编译结果。
 
-[在线 Demo（无需注册）](https://1998x-stack.github.io/X-Wiki/demo/) · [知识入口 index.md](index.md) · [产品文档](docs/product/README.md) · PH/HN 用户研究 · [六阶段工程路线图](docs/product/stages/README.md)
+[在线 Demo（无需注册）](https://1998x-stack.github.io/X-Wiki/demo/) · [知识入口 index.md](index.md) · [产品文档](docs/product/README.md) · [PH/HN 用户研究](docs/product/research/PH-HN-2026.md) · [六阶段工程路线图](docs/product/stages/README.md)
 
 ## 快速开始
 
